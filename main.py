@@ -8,6 +8,8 @@ import json
 from umqtt.simple import MQTTClient
 from mfrc522 import MFRC522
 
+import utils.transport
+import utils.session
 # ===================== CONFIG - CHANGE THESE =====================
 TEAM_ID         = "batidao"              # MUST BE UNIQUE (your choice, e.g. m_kigali, team_m_rw, grp_m_2026)
 WIFI_SSID       = "EdNet"          # Replace with real SSID (2.4 GHz only!)
